@@ -1,0 +1,6 @@
+# Dependencies for Whisper Transcription Colab
+openai-whisper>=20230314
+ffmpeg-python>=0.2.0
+torch>=2.0.0
+numpy>=1.23.0
+tqdm>=4.64.0
